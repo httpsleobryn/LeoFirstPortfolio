@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <style>
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem 3rem;
+      background: rgba(0,0,0,0.6);
+    }
+
+    .left-nav {
+      display: flex;
+      gap: 1rem;
+    }
+    
+    .left-nav button,
+    footer button {
+      background: transparent;
+      border: 2px solid white;
+      color: white;
+      font-size: 1rem;
+      cursor: pointer;
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      transition: all 0.3s ease;
+    }
+
+    .left-nav button:hover {
+      background: white;
+      color: #c22222;
+    }
+
+    footer button {
+      border: 2px solid #c22222;
+      color: #c22222;
+    }
+
+    footer button:hover {
+      background: #c22222;
+      color: white;
+    }
+
+    .right-nav img {
+      height: 50px;
+      border-radius: 50%;
+    }
+
+    .hero {
+      height: 100vh;
+      background: linear-gradient(rgba(0, 0, 0, 0.76), rgba(223, 5, 5, 0.94)), url('hero') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      flex-direction: column;
+      color: white;
+      padding: 2rem;
+    }
+
+    .hero-img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 1.5rem;
+      border: 4px solid white;
+    }
+
+    .name {
+      font-size: 5rem;
+      text-transform: uppercase;
+      line-height: 1;
+    }
+
+    .name span {
+      font-weight: 900;
+      letter-spacing: 2px;
+    }
+
+    .work {
+      letter-spacing: 2.5px;
+      font-size: 1.25rem;
+      margin-top: 0.5rem;
+    }
+
+    .sec-des {
+      background-color: #f9fafb;
+      color: rgb(194, 34, 34);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 9rem 7.5rem;
+    }
+
+    .sec-des-left {
+      max-width: 50ch;
+    }
+
+    .sec-des p {
+      line-height: 2;
+    }
+
+    h3 {
+      font-size: 3rem;
+      color: rgb(210, 15, 15);
+    }
+
+    .sec-des img {
+      width: 30vw;
+      border-radius: 50%;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+    }
+
+    .exp {
+      padding: 10rem 7.5rem;
+      background: #0c0909;
+      color: #ebebeb;
+      display: flex;
+    }
+
+    .exp h3 {
+      color: rgb(220, 20, 20);
+    }
+
+    .exp img {
+      border-radius: 10px;
+      width: 30vw;
+    }
+
+    .exp-left {
+      order: 2;
+    }
+
+    .education {
+      flex-direction: column;
+      text-align: center;
+      padding: 9rem 7.5rem;
+      background-color: #ffcdb6;
+      color: rgb(194, 34, 34);
+    }
+
+    .edu-gallery {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .edu-item img {
+      width: 300px;
+      border-radius: 15px;
+      margin-bottom: 0.5rem;
+    }
+
+    .edu-item p {
+      font-weight: 600;
+      color: rgb(210, 15, 15);
+    }
+
+    .contact {
+      padding: 9rem 7.5rem;
+      color: rgb(194, 34, 34);
+    }
+
+    .contact > p {
+      color: black;
+    }
+
+    h2 {
+      font-size: 4rem;
+    }
+
+    .free {
+      font-weight: 600;
+      text-decoration: underline;
+    }
+
+    .contact-text1 {
+      font-size: 1.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .email {
+      font-weight: 600;
+      font-size: 1.25rem;
+    }
+
+    hr {
+      width: 95vw;
+      margin: 0 auto;
+    }
+
+    footer {
+      display: flex;
+      justify-content: flex-end;
+      padding: 1rem 2.5rem;
+      color: rgb(194, 34, 34);
+    }
+
+    .box {
+      margin: 2rem auto;
+      padding: 1.5rem 2rem;
+      background-color: #f4f4f4;
+      border: 2px solid #c22222;
+      border-radius: 10px;
+      font-weight: 600;
+      color: #222;
+      text-align: center;
+      width: fit-content;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="left-nav">
+        <button>Home</button>
+        <button>About</button>
+        <button>Experience</button>
+        <button>Contact</button>
+      </div>
+      <div class="right-nav">
+        <img src="University-of-San-Carlos-USC.png" alt="Logo">
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <img src="freaky.jpg" alt="Profile Picture" class="hero-img">
+    <div class="name">Leopert Bryan A. <br><span>Perilla</span></div>
+    <div class="work">WebDev1</div>
+  </section>
+
+  <section class="sec-des">
+    <div class="sec-des-left">
+      <h3>About</h3>
+      <p>
+        From lines of code to vibrant virtual landscapes, their expertise unveils captivating realms, inviting players to partake in unforgettable adventures. Together, with 10 years of Experience, we can bring your imagination into a game. They craft immersive worlds, inviting all to unforgettable adventures having C# and C++ expertise.
+      </p>
+    </div>
+    <img src="suck.jpg" alt="Sukuna">
+  </section>
+
+  <section class="sec-des exp">
+    <div class="sec-des-left exp-left">
+      <h3>Experience</h3>
+      <p>
+        Zero Experience but ready to fight in the ring with my barehands, I am a professional Tambay since Day One.
+      </p>
+    </div>
+    <img src="cute.jpg" alt="A Photo of Nightshade">
+  </section>
+
+  <section class="sec-des education">
+    <div>
+      <h3>Educational Background</h3>
+      <p>My academic journey that shaped my skills and passion for development.</p>
+    </div>
+    <div class="edu-gallery">
+      <div class="edu-item">
+        <img src="school1.webp" alt="School 1">
+        <p>Bayag National HighSchool</p>
+      </div>
+      <div class="edu-item">
+        <img src="univ.jpg" alt="School 2">
+        <p>University of San Carlos</p>
+      </div>
+      <div class="edu-item">
+        <img src="jujustu.webp" alt="School 3">
+        <p>Tokyo Jujustu High - School of Sorcery</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact">
+    <h2>Contact</h2>
+    <p class="contact-text1">
+      Get in touch with Me or else I will <span class="free">Touch You</span>.
+    </p>
+    <ul class="email">
+      <li>leopert.perilla@gmail.com</li>
+      <li>24105052@usc.edu.ph</li>
+    </ul>
+  </section>
+
+  <hr>
+
+  <footer>
+    <span>Made with Love.</span>
+  </footer>
+
+  <div class="box">
+    University of San Carlos
+  </div>
+</body>
+</html>
